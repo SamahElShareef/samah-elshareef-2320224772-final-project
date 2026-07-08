@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Our Story</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="hero thin-hero">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home & Offers</a></li>
+                    <li><a href="reservation.html">Place Order</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about">
+            <div class="container">
+                <h1>About Us</h1>
+                <p>Welcome to our restaurant, where great taste meets warm hospitality. We are dedicated to serving high-quality meals made from fresh ingredients and carefully selected recipes that satisfy every taste. Our menu offers a variety of delicious dishes, from classic fast food to traditional favorites, all prepared with love and attention to detail.</p>
+                
+                <h2 class="section-title" style="margin-top: 50px; font-size: 32px; color: rgb(78, 47, 47); font-family: Impact, sans-serif; text-align: center; margin-bottom: 20px;">Why Choose Us?</h2>
+                <p>From the sizzle of our premium grilled meats to the perfect golden crust of our artisanal pastries, we pour love and meticulous attention into every detail. Whether you are celebrating a special family gathering or enjoying a cozy meal at home, we promise an extraordinary journey of taste that satisfies every palate.</p>
+            </div>
+        </section>
+         <section style="max-width: 1000px; margin: 60px auto; width: 90%; text-align: center;">
+            <h2 style="font-family: Impact, sans-serif; color: rgb(78, 47, 47); margin-bottom: 25px; font-size: 32px;">Find Us On Map</h2>
+            <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6717.029115727422!2d34.472896033665!3d31.49936004631869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14fd7f9dcb65c43d%3A0xe9ca5ed71727f62d!2z2YXYstin2Kwg2YPYp9mB2YrZhw!5e0!3m2!1sar!2s!4v1783337843459!5m2!1sar!2s"
+                            width="600"
+                            height="450"
+                            title="Golden Bean location in Gaza"
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+        </section>
+
+        <section class="reviews-section">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-grid">
+                
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The best pizza I have ever tasted! The crust is incredibly soft and the ingredients are super fresh. Highly recommended!"</p>
+                    <h4 class="customer-name">- Emily Watson</h4>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Amazing atmosphere and top-notch hospitality. The table booking system was smooth, and the grilled meat was cooked to perfection."</p>
+                    <h4 class="customer-name">- David Miller</h4>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Fast delivery service and the pastries arrived fresh and warm. It has officially become my favorite restaurant!"</p>
+                    <h4 class="customer-name">- Sophia Khaled</h4>
+                </div>
+
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-box">
+                <h3>Working Hours</h3>
+                <p>Everyday: 12:00 PM - 12:00 AM</p>
+                <p>Weekends: 12:00 PM - 02:00 AM</p>
+            </div>
+            <div class="footer-box">
+                <h3>Our Location</h3>
+                <p>123 Luxury Street, Downtown Creative City</p>
+                <p>Palestine, Gaza</p>
+            </div>
+            <div class="footer-box">
+                <h3>Connect With Us</h3>
+                <p>Phone: +970 56-666-666</p>
+                <p>Instagram: <a href="https://instagram.com" target="_blank">@samah.restaurant</a></p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2026 <a href="index.html">Samah El-Shareef</a>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        var mainNavList = document.querySelector('#mainNav ul');
+        if (mobileMenuBtn && mainNavList) {
+            mobileMenuBtn.onclick = function() {
+                mainNavList.classList.toggle('show-mobile-menu');
+            }
+        }
+    </script>
+</body>
+</html>

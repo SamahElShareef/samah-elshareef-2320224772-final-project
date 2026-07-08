@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order & Reservation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="hero thin-hero">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home & Offers</a></li>
+                    <li><a href="reservation.html" class="active">Place Order</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="reservation-section">
+            <h1 class="form-title">Place Your Order / Book Table</h1>
+            <form class="booking-form" id="reservationForm">
+                <div class="form-control-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-control-group">
+                    <label for="userEmail">Email Address</label>
+                    <input type="email" id="userEmail" required placeholder="name@example.com">
+                </div>
+
+                <div class="form-control-group">
+                    <label for="orderType">Order Type</label>
+                    <select id="orderType" required onchange="toggleFormFields()">
+                        <option value="delivery">Home Delivery (توصيل للمنزل)</option>
+                        <option value="dinein">Dine-in & Book Table (تناول في المطعم وحجز طاولة)</option>
+                    </select>
+                </div>
+
+                <div class="form-control-group">
+                    <label for="resDate">Delivery / Reservation Date</label>
+                    <input type="date" id="resDate" required>
+                </div>
+
+                <div class="form-control-group" id="addressGroup">
+                    <label for="deliveryAddress">Delivery Address</label>
+                    <input type="text" id="deliveryAddress" required placeholder="Enter your full street and building address">
+                </div>
+
+                <div class="form-control-group" id="guestsGroup" style="display: none;">
+                    <label for="tableSize">Number of Guests</label>
+                    <select id="tableSize">
+                        <option value="">Select size...</option>
+                        <option value="2">2 Persons</option>
+                        <option value="4">4 Persons</option>
+                        <option value="6">Family Size (6+)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-form-btn">Confirm Order & Reservation</button>
+            </form>
+            <div id="formSuccessAlert" class="success-alert">Thank you! Your request has been received successfully.</div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-box">
+                <h3>Working Hours</h3>
+                <p>Everyday: 12:00 PM - 12:00 AM</p>
+                <p>Weekends: 12:00 PM - 02:00 AM</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Our Location</h3>
+                <p>123 Luxury Street, Downtown Creative City</p>
+                <p>Palestine, Gaza</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Connect With Us</h3>
+                <p>Phone: +970 56-666-666</p>
+                <p>Instagram: <a href="https://instagram.com" target="_blank">@samah.restaurant</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-copyright">
+            <p>© 2026 <a href="index.html">Samah El-Shareef</a>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        var mainNavList = document.querySelector('#mainNav ul');
+
+        if (mobileMenuBtn && mainNavList) {
+            mobileMenuBtn.onclick = function() {
+                mainNavList.classList.toggle('show-mobile-menu');
+            }
+        }
+
+        function toggleFormFields() {
+            var orderType = document.getElementById('orderType').value;
+            var addressGroup = document.getElementById('addressGroup');
+            var deliveryAddress = document.getElementById('deliveryAddress');
+            var guestsGroup = document.getElementById('guestsGroup');
+            var tableSize = document.getElementById('tableSize');
+            
+            if (orderType === 'dinein') {
+                guestsGroup.style.display = 'block';
+                tableSize.required = true;
+                addressGroup.style.display = 'none';
+                deliveryAddress.required = false;
+                deliveryAddress.value = "";
+            } else {
+                addressGroup.style.display = 'block';
+                deliveryAddress.required = true;
+                guestsGroup.style.display = 'none';
+                tableSize.required = false;
+                tableSize.value = "";
+            }
+        }
+
+        var reservationForm = document.getElementById('reservationForm');
+        var formSuccessAlert = document.getElementById('formSuccessAlert');
+
+        if (reservationForm) {
+            reservationForm.onsubmit = function(event) {
+                event.preventDefault(); 
+                formSuccessAlert.style.display = 'block'; 
+                reservationForm.reset(); 
+                document.getElementById('addressGroup').style.display = 'block';
+                document.getElementById('guestsGroup').style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

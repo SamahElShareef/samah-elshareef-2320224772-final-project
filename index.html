@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant - Special Offers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+    <header>
+        <div class="hero">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Home & Offers</a></li>
+                    <li><a href="reservation.html">Place Order</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   
+    <main>
+        
+        <section class="menu-section">
+            <h2 class="section-title">Our Special Offers</h2>
+            
+           
+            <div class="menu-custom-grid">
+                
+            
+                <div class="custom-card">
+                    <img src="image/IMG_4214.PNG" class="card-img-top" alt="Pizza">
+                    <div class="card-body">
+                        <h5 class="card-title">Pizza</h5>
+                        <p class="card-text">Is made with a crispy yet soft crust topped with rich tomato sauce melted mozzarella style experience.</p>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-item item-secondary">35$</li>
+                        <li class="list-item item-warning">Vegetable Pizza</li>
+                        <li class="list-item item-secondary">Family Size</li>
+                    </ul>
+                    <div class="card-buttons">
+                        <a href="reservation.html" class="card-link btn-book-now">Book Table & Order</a>
+                    </div>
+                </div>
+
+             
+                <div class="custom-card">
+                    <img src="image/IMG_4215.PNG" class="card-img-top" alt="Barbecue">
+                    <div class="card-body">
+                        <h5 class="card-title">Barbecue</h5>
+                        <p class="card-text">Is prepared with tender marinated meat slowly roasted on a vertical grill wrapped in soft bread.</p>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-item item-secondary">45$</li>
+                        <li class="list-item item-warning">Grilled Meat</li>
+                        <li class="list-item item-secondary">Family Size</li>
+                    </ul>
+                    <div class="card-buttons">
+                        <a href="reservation.html" class="card-link btn-book-now">Book Table & Order</a>
+                    </div>
+                </div>
+
+               
+                <div class="custom-card">
+                    <img src="image/IMG_E4216.JPG.jpeg" class="card-img-top" alt="Chrimp">
+                    <div class="card-body">
+                        <h5 class="card-title">Chrimp</h5>
+                        <p class="card-text">The seafood platter offers a delicious mix of fried shrimp and fish fillet, cooked to perfection.</p>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-item item-secondary">40$</li>
+                        <li class="list-item item-warning">Shrimp Soup</li>
+                        <li class="list-item item-secondary">Family Size</li>
+                    </ul>
+                    <div class="card-buttons">
+                        <a href="reservation.html" class="card-link btn-book-now">Book Table & Order</a>
+                    </div>
+                </div>
+
+              
+                <div class="custom-card">
+                    <img src="image/IMG_E4217.JPG.jpeg" class="card-img-top" alt="Pastries">
+                    <div class="card-body">
+                        <h5 class="card-title">Pastries</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-item item-secondary">25$</li>
+                        <li class="list-item item-warning">Cheese Pastry</li>
+                        <li class="list-item item-secondary">Family Size</li>
+                    </ul>
+                    <div class="card-buttons">
+                        <a href="reservation.html" class="card-link btn-book-now">Book Table & Order</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section class="photo">
+            <button id="showMenuBtn">View Full Menu Guide</button>
+            <div class="click" id="menuPhotoContainer">
+                <span id="closeMenuBtn">Close Menu Guide</span>
+                <img src="image/IMG_4213.PNG" alt="Full Restaurant Menu Guide">
+            </div>
+        </section>
+    </main>
+
+   
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-box">
+                <h3>Working Hours</h3>
+                <p>Everyday: 12:00 PM - 12:00 AM</p>
+                <p>Weekends: 12:00 PM - 02:00 AM</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Our Location</h3>
+                <p>123 Luxury Street, Downtown Creative City</p>
+                <p>Palestine, Gaza</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Connect With Us</h3>
+                <p>Phone: +970 56-666-666</p>
+                <p>Instagram: <a href="https://instagram.com" target="_blank">@samah.restaurant</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-copyright">
+            <p>© 2026 <a href="index.html">Samah El-Shareef</a>. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        var btt = document.getElementById('showMenuBtn');
+        var info = document.getElementById('menuPhotoContainer');
+        var sap = document.getElementById('closeMenuBtn');
+        
+        if (btt && info && sap) {
+            btt.onclick = function(){
+                info.classList.add('samah');
+            }
+            sap.onclick = function(){
+                info.classList.remove('samah');
+            }
+        }
+
+        var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        var mainNavList = document.querySelector('#mainNav ul');
+
+        if (mobileMenuBtn && mainNavList) {
+            mobileMenuBtn.onclick = function() {
+                mainNavList.classList.toggle('show-mobile-menu');
+            }
+        }
+    </script>
+</body>
+</html>
